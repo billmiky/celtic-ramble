@@ -1,0 +1,5 @@
+{
+  "name": "The Highlands Monograph",
+  "description": "A curated digital journey through the mist-shrouded peaks and silent glens of Scotland's untamed north.",
+  "requestFramePermissions": ["geolocation"]
+}
